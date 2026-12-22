@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio Detective — Portfolio Review Simulator</title>
+<link rel="stylesheet" href="css/styles.css"></head><body>
+<div class="hdr"><div class="htop"><div class="hlogo">🔍</div><div><div class="htitle">Portfolio Detective</div><div class="hsub">Portfolio review simulator</div></div><div class="hchip" id="hchip"></div></div>
+<div class="nav" role="tablist"><button class="nb on" data-t="score">📊 Scorecard</button><button class="nb" data-t="audit">🔍 Issue Audit</button><button class="nb" data-t="plan">📋 Action Plan</button><button class="nb" data-t="impact">📈 Long-term Impact</button></div></div>
+<div class="main">
+<div class="panel on" id="p-score"><div class="g4 keep2" id="stats" style="margin-bottom:14px"></div><div class="g21">
+<div class="card"><div class="ctitle">⚙️ Client portfolio</div><div id="fields"></div><button class="btn sec" id="reset">Reset to sample case</button></div>
+<div><div class="card"><div class="ctitle">🎯 Health score</div><div id="donut" style="text-align:center"></div></div><div class="card"><div class="ctitle">📊 SCORE breakdown</div><div id="cats"></div><div class="ins" id="sins"></div></div></div></div></div>
+<div class="panel" id="p-audit"><div class="g21"><div class="card"><div class="ctitle">🎯 Your audit</div><div id="aprog"></div><div class="g2" id="astats" style="margin:10px 0"></div><div class="row"><button class="btn sec" id="all">Reveal all</button><button class="btn sec" id="again">Start over</button></div></div>
+<div class="card"><div class="ctitle">🔍 Judge each issue, then reveal it</div><div class="note" style="margin-bottom:10px">Guess how serious each finding is for this client. Your guess is scored against the review rules.</div><div id="items"></div></div></div></div>
+<div class="panel" id="p-plan"><div class="card"><div class="ctitle">📋 Prioritised actions</div><div id="plan" style="overflow-x:auto"></div></div></div>
+<div class="panel" id="p-impact"><div class="card"><div class="ctitle">📈 Wealth over 20 years</div><div id="chart"></div><div class="legend"><span><span class="dot" style="background:#94A3B8"></span>As it is now</span><span><span class="dot" style="background:#D97706"></span>After actions</span></div><div class="ins" id="iins"></div></div></div>
+</div>
+<footer>Educational simulation using simplified assumptions (11% gross return, 30% equity fall as the stress test). Not investment or tax advice. Built by Jay Sharma.</footer>
+<script src="js/util.js"></script><script src="js/model.js"></script><script src="js/charts.js"></script><script src="js/main.js"></script>
+</body></html>

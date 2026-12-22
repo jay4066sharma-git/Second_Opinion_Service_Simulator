@@ -1,1 +1,0 @@
-{ "name": "portfolio-detective", "version": "1.0.0", "private": true, "license": "MIT", "scripts": { "test": "node tests/model.test.js" } }

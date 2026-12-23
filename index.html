@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Detective · Second-opinion portfolio review simulator</title>
+<meta name="description" content="Review an investment portfolio like an analyst: a SCORE card, ten rule-based checks, a detective game and an action plan. Runs in the browser, no sign-up.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="14" cy="14" r="8" fill="none" stroke="#7db4ff" stroke-width="3"/><line x1="20" y1="20" x2="28" y2="28" stroke="#7db4ff" stroke-width="3.5" stroke-linecap="round"/><path d="M10 15l3 3 5-6" fill="none" stroke="#5eead4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><h1>Portfolio Detective</h1><p>Second-opinion portfolio review simulator</p></div>
+    </div>
+    <div class="chip" id="lvl-chip"></div>
+  </div>
+  <nav class="wrap tabs" role="tablist">
+    <button role="tab" data-tab="portfolio">Portfolio &amp; scorecard</button>
+    <button role="tab" data-tab="investigate">Investigate</button>
+    <button role="tab" data-tab="plan">Action plan</button>
+    <button role="tab" data-tab="record">Case record</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section id="tab-portfolio" class="tab">
+    <div class="toolbar">
+      <button class="btn" data-act="sample">Load sample case</button>
+      <button class="btn" data-act="blank">Start blank</button>
+      <span class="muted small">Amounts are in ₹ lakh. Everything on the right updates as you type.</span>
+    </div>
+    <div class="cols">
+      <div>
+        <div class="card"><h3>Client</h3><div class="form" id="client-form"></div></div>
+        <div class="card"><div class="card-h"><h3>Holdings</h3><button class="btn sm" data-act="add-h">+ Add holding</button></div><div class="scroll" id="holdings"></div>
+          <p class="muted small">Cost % is the yearly expense ratio or charge. ULIPs are treated as equity-linked.</p></div>
+        <div class="card"><div class="card-h"><h3>Goals</h3><button class="btn sm" data-act="add-g">+ Add goal</button></div><div class="scroll" id="goals"></div></div>
+      </div>
+      <aside><div class="card sticky" id="score-panel"></div>
+        <details class="card how"><summary>How the score works</summary>
+          <p><b>S</b> Suitability: equity share vs a reference of 110 − age, adjusted ±10 for risk appetite.</p>
+          <p><b>C</b> Costs: fund costs plus advisory fee, against 0.8%.</p>
+          <p><b>O</b> Optimisation: surplus funds per group (3 large/flexi, 2 mid/small, 1 international) and any holding over 25%.</p>
+          <p><b>R</b> Risk: near-term goal money not held in safe assets, and equity above the reference.</p>
+          <p><b>E</b> Efficiency: tax-loss harvesting, idle cash and physical gold.</p>
+          <p class="muted small">Weights: S 20%, C 25%, O 15%, R 25%, E 15%. All assumptions are constants at the top of <code>js/model.js</code>.</p></details>
+      </aside>
+    </div>
+  </section>
+
+  <section id="tab-investigate" class="tab" hidden><div id="investigate"></div></section>
+  <section id="tab-plan" class="tab" hidden><div id="plan"></div></section>
+  <section id="tab-record" class="tab" hidden><div id="record"></div></section>
+</main>
+
+<footer class="wrap foot">
+  <p>Educational simulator, not investment advice. Built by <span id="author"></span> · <span id="year"></span> · MIT licence</p>
+</footer>
+
+<script src="js/util.js"></script>
+<script src="js/model.js"></script>
+<script src="js/sample.js"></script>
+<script src="js/state.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/ui-portfolio.js"></script>
+<script src="js/ui-investigate.js"></script>
+<script src="js/ui-plan.js"></script>
+<script src="js/ui-record.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

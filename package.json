@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-detective",
+  "version": "1.0.0",
+  "description": "Second-opinion portfolio review simulator: SCORE card, ten rule-based checks, detective game and action plan",
+  "private": true,
+  "scripts": {
+    "test": "node tests/model.test.js",
+    "serve": "npx serve ."
+  },
+  "license": "MIT"
+}

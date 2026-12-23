@@ -4,7 +4,7 @@ A second-opinion portfolio review simulator. Enter a portfolio (or load the samp
 
 Runs entirely in the browser. No sign-up, no server, no data leaves your device.
 
-**Live demo:** https://YOUR-USERNAME.github.io/REPO-NAME/
+**Live demo:** https://portfolio-detective-nu.vercel.app/#portfolio
 
 ![Portfolio and SCORE card](assets/screenshot.png)
 ![Investigate round with results](assets/screenshot-investigate.png)
@@ -89,10 +89,6 @@ tests/model.test.js
 ```
 
 Vanilla HTML, CSS and JavaScript. No framework, no CDN, no tracking.
-
-## Deploy on GitHub Pages
-
-Settings → Pages → Deploy from a branch → `main` / `/ (root)`. Then replace `YOUR-USERNAME/REPO-NAME` in this README with your own.
 
 ## Licence
 
